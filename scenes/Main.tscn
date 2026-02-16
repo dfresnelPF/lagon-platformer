@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://k872jd2wvpkc"]
+
+[ext_resource type="PackedScene" uid="uid://b0ow2wiws4ncn" path="res://scenes/levels/test_level.tscn" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=528720400]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1325318470]
+
+[node name="Level" type="Node2D" parent="." unique_id=835279312]
+
+[node name="TestLevel" parent="Level" unique_id=2129148623 instance=ExtResource("1_o5qli")]
